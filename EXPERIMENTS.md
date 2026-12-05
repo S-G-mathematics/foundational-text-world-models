@@ -1,6 +1,6 @@
 # Experimental Methodology & Diagnostics
 
-This document outlines the rigorous empirical methods used to evaluate the FTWM architecture in the EggWorld domain, leading to the discovery of the **Latent-Physical Decoupling** phenomenon.
+This document records the reported experimental methodology and diagnostics for FTWM in EggWorld. The public training and evaluation scripts are mock-data reference entry points, not a complete replication package. Checkpoints, raw run logs, and the transition dataset are not bundled; the numerical results below should be read as reported observations rather than freshly verified outputs.
 
 ## 1. Domain-Adaptive Pre-Training (DAPT)
 We fine-tuned the `microsoft/phi-1_5` (1.3B parameter) model strictly on 10,000 synthetically generated transition triples from the `EggWorldEnv` simulator. 
